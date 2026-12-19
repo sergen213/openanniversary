@@ -1,5 +1,7 @@
 # OpenAnniversary
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/X4J02COYWB)
+
 An original, native Linux reimplementation of *Tomb Raider: Anniversary* (2007,
 Crystal Dynamics cdc/Legend engine) that runs against your own installed copy
 of the game.
